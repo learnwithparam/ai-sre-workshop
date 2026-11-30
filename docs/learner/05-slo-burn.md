@@ -2,7 +2,7 @@
 
 ## Why a burn rate
 
-A promise like "99.5 percent of signups work" leaves a small budget for failure. Half a percent of requests may fail. The burn rate says how fast you spend that budget. A burn rate of 1 spends it right on time. A burn rate of 14 spends a month of budget in about two days.
+A promise like "99.5 percent of signups work" leaves a small budget for failure. Such a promise is an SLO, a service level objective. The burn rate says how fast you spend that budget. A burn rate of 1 spends it right on time. A burn rate of 14 spends a month of budget in about two days.
 
 Complementary materials:
 
@@ -16,9 +16,13 @@ You can work out the burn rate of the last hour for one service, and read it nex
 
 ## Before
 
-The team pages on any error rate over 1 percent. A two minute blip at 3 a.m. wakes someone up, and it is over before they log in. A slow leak at 0.8 percent never pages, and it eats the whole month of budget. The alert watched size, not speed.
+<!-- canvas -->
+![Measure how fast the error budget burns.](../images/canvas/burn-rate.svg)
 
-![SLO burn: an SLO of 99.5 percent leaves an error budget of 0.5 percent. The error rate of the last hour and the last six hours are each divided by the budget to give two burn rates. Read both: both high means a real burn to act on, only the hour high means a blip that stopped.](../images/diagrams/slo-burn.svg)
+Step through [Measure how fast the error budget burns](https://canvas.learnwithparam.com/case.html#aisre/6) one part at a time.
+<!-- /canvas -->
+
+The team pages on any error rate over 1 percent. A two minute blip at 3 a.m. wakes someone up, and it is over before they log in. A slow leak at 0.8 percent never pages, and it eats the whole month of budget. The alert watched size, not speed.
 
 The burn rate fixes both:
 

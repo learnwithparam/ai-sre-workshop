@@ -16,9 +16,13 @@ You can turn spans into one row per time bucket, with requests, errors and the e
 
 ## Before
 
-A team sets an alert: page when there are more than 50 errors a minute. At night, traffic is low, so half the signups can fail and nobody is paged. In the day, a busy minute pages them for nothing. The count was the wrong signal.
+<!-- canvas -->
+![Spot a minute that is not normal.](../images/canvas/anomaly.svg)
 
-![The anomaly detector: server spans are cut into 10 second buckets with an error rate in each. Older buckets make a baseline of mean and spread, past incidents are left out, and the last minute is tested against mean plus three sigma and a 5 point floor before an incident opens on the control page.](../images/diagrams/anomaly-detector.svg)
+Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/3) one part at a time.
+<!-- /canvas -->
+
+A team sets an alert: page when there are more than 50 errors a minute. At night, traffic is low, so half the signups can fail and nobody is paged. In the day, a busy minute pages them for nothing. The count was the wrong signal.
 
 The lab does it with rates:
 

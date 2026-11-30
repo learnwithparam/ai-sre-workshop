@@ -18,7 +18,7 @@ LESSON_SECTIONS = (
     "If you get stuck",
     "Next",
 )
-DIAGRAM = re.compile(r"!\[[^\]]+\]\(\.\./images/diagrams/([\w-]+\.svg)\)")
+DIAGRAM = re.compile(r"!\[[^\]]+\]\(\.\./images/canvas/([\w-]+\.svg)\)")
 SECTIONS = [
     "The problem",
     "What you build",
@@ -80,15 +80,16 @@ def test_every_lesson_has_its_shape():
 
 
 def test_every_lesson_draws_its_system():
-    """Each lesson shows a canvas drawing that exists, and no two lessons share one."""
+    """Each lesson shows a canvas drawing, no two share one, and the one left over is the walkthrough's."""
     drawings = []
     for lesson in sorted(LESSONS.glob("*.md")):
         found = DIAGRAM.findall(lesson.read_text())
-        assert found, f"{lesson.name}: no drawing from docs/images/diagrams/"
-        assert all((ROOT / "docs" / "images" / "diagrams" / name).is_file() for name in found), lesson.name
+        assert found, f"{lesson.name}: no drawing from docs/images/canvas/"
+        assert all((ROOT / "docs" / "images" / "canvas" / name).is_file() for name in found), lesson.name
         drawings += found
     assert len(drawings) == len(set(drawings))
-    on_disk = {p.name for p in (ROOT / "docs" / "images" / "diagrams").glob("*.svg")}
+    on_disk = {p.name for p in (ROOT / "docs" / "images" / "canvas").glob("*.svg")}
+    drawings += re.findall(r"\]\(images/canvas/([\w-]+\.svg)\)", DOC.read_text())
     assert on_disk == set(drawings), f"unused drawings: {on_disk - set(drawings)}"
 
 

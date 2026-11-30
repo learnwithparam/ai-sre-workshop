@@ -19,8 +19,8 @@ also runs live. `make e2e` proves every change before it is called done.
 - The audit log is append-only; state derives from `sre.incident_events`.
 - Learners follow `docs/learner/`, one lesson per exercise plus setup and the live incident, in the buildcamp
   lesson shape: why with reading links, a Before drawing, steps that each end in **Verify:**, and an `Expect:`
-  line after every bash block. Every `evidence/screens/*.png` sits on some lesson. Drawings are lwp-canvas
-  Misc case `aisre`, saved as SVG into `docs/images/diagrams/`: change the canvas, then export again.
+  line after every bash block. Every `evidence/screens/*.png` sits on some lesson. Drawings are the lwp-canvas
+  case `aisre`, one module per lesson, written into `docs/images/canvas/` by `bun run drawings` in lwp-canvas.
   `docs/walkthrough.md` holds the ideas: six fixed sections, every concept an anchor.
   `tests/test_walkthrough_shape.py` checks both, and `make check` parses each Mermaid diagram
   (`scripts/check-mermaid.mjs`).
