@@ -17,9 +17,9 @@ The whole stack runs on your laptop. You can open each page, make a signup, and 
 ## Before
 
 <!-- canvas -->
-![Follow one bad release from signup to rollback.](../images/canvas/lab.svg)
+![Run the whole lab on your laptop.](../images/canvas/run-the-whole-lab-on-your-laptop.svg)
 
-Step through [Follow one bad release from signup to rollback](https://canvas.learnwithparam.com/case.html#aisre/1) one part at a time.
+Step through [Run the whole lab on your laptop](https://canvas.learnwithparam.com/case.html#aisre/6) one part at a time.
 <!-- /canvas -->
 
 A team runs a signup page called Tallyfern. One morning, a new release makes signups slow and some fail. Nobody sees it for an hour. When someone looks, they open four tools and guess.

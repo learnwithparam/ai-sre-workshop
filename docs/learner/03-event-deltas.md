@@ -17,9 +17,9 @@ You can mark each log pattern as new or old, and rank the new ones first.
 ## Before
 
 <!-- canvas -->
-![Find the log lines that are new.](../images/canvas/log-pattern.svg)
+![Find the log lines that are new.](../images/canvas/find-the-log-lines-that-are-new.svg)
 
-Step through [Find the log lines that are new](https://canvas.learnwithparam.com/case.html#aisre/4) one part at a time.
+Step through [Find the log lines that are new](https://canvas.learnwithparam.com/case.html#aisre/9) one part at a time.
 <!-- /canvas -->
 
 An incident opens. You search the logs for "error" and get ten thousand lines. Most say the same thing with a different number in them. Some have shown up every day for a year. You read the first page, see nothing new, and give up.
