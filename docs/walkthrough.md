@@ -29,9 +29,9 @@ The lab has two failures to practise on.
 ## How it works
 
 <!-- canvas -->
-![See the whole path of one incident.](images/canvas/lab-whole-map.svg)
+![Look at the AI SRE that runs today.](images/canvas/look-at-the-ai-sre-that-runs-today.svg)
 
-Step through [See the whole path of one incident](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
+Step through [Look at the AI SRE that runs today](https://canvas.learnwithparam.com/case.html#aisre/13) one part at a time.
 <!-- /canvas -->
 
 The loop has six steps: detect, investigate, propose, approve, execute and verify. The agent does the reading and the proposing. A person makes the call, and the server enforces both stops. A log line cannot argue with a server that checks for an approval row.

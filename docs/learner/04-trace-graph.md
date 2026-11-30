@@ -17,9 +17,9 @@ You can list the worst requests first, then open one and read its waterfall.
 ## Before
 
 <!-- canvas -->
-![Open one request to prove the cause.](../images/canvas/waterfall.svg)
+![Open one request to prove the cause.](../images/canvas/open-one-request-to-prove-the-cause.svg)
 
-Step through [Open one request to prove the cause](https://canvas.learnwithparam.com/case.html#aisre/5) one part at a time.
+Step through [Open one request to prove the cause](https://canvas.learnwithparam.com/case.html#aisre/10) one part at a time.
 <!-- /canvas -->
 
 The agent says "the database is slow" and sounds sure. You have no way to check. Maybe it read the right rows. Maybe it made up a smooth story. You approve, and nothing gets better.

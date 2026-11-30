@@ -17,9 +17,9 @@ You break the app on purpose. The agent finds the cause with the queries you wro
 ## Before
 
 <!-- canvas -->
-![Approve each change the agent proposes.](../images/canvas/guarded-action.svg)
+![Approve each change the agent proposes.](../images/canvas/approve-each-change-the-agent-proposes.svg)
 
-Step through [Approve each change the agent proposes](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
+Step through [Approve each change the agent proposes](https://canvas.learnwithparam.com/case.html#aisre/12) one part at a time.
 <!-- /canvas -->
 
 A team gives its agent a shell and says "fix it". The agent reads a log line that says "restart the database". It does. Signups stop for everyone, and nobody can say who decided or why.
