@@ -28,6 +28,12 @@ The lab has two failures to practise on.
 
 ## How it works
 
+<!-- canvas -->
+![See the whole path of one incident.](images/canvas/lab-whole-map.svg)
+
+Step through [See the whole path of one incident](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
+<!-- /canvas -->
+
 The loop has six steps: detect, investigate, propose, approve, execute and verify. The agent does the reading and the proposing. A person makes the call, and the server enforces both stops. A log line cannot argue with a server that checks for an approval row.
 
 ### The loop

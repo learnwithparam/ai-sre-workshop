@@ -16,9 +16,13 @@ You break the app on purpose. The agent finds the cause with the queries you wro
 
 ## Before
 
-A team gives its agent a shell and says "fix it". The agent reads a log line that says "restart the database". It does. Signups stop for everyone, and nobody can say who decided or why.
+<!-- canvas -->
+![Approve each change the agent proposes.](../images/canvas/guarded-action.svg)
 
-![One live incident: the detector reads ClickHouse every 10 seconds and opens an incident. You hand it to the AI SRE, which queries ClickHouse through mcp-clickhouse with a read only SQL user and asks Claude to read the rows. It calls propose_remediation with one change and trace ids. The action list and grounding check it, and a log line trick is blocked. The approval page shows evidence and blast radius. Only after approval does execute_remediation run the runner, which rolls back the signup app. A recovery check waits for fresh traffic, and the audit log records every step.](../images/diagrams/incident-loop.svg)
+Step through [Approve each change the agent proposes](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
+<!-- /canvas -->
+
+A team gives its agent a shell and says "fix it". The agent reads a log line that says "restart the database". It does. Signups stop for everyone, and nobody can say who decided or why.
 
 In this lab, each step has one owner:
 

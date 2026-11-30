@@ -2,7 +2,7 @@
 
 ## Why compare two windows
 
-A failing service writes many log lines. Most of them also show up on a good day. The line that matters is the one that is new. So you compare the incident window with the same stretch of time just before it.
+A failing service writes many log lines. Most of them also show up on a good day. The line that matters is the one that is new. So you compare the incident window with the same stretch of time just before it. That comparison is called an event delta.
 
 Complementary materials:
 
@@ -16,9 +16,13 @@ You can mark each log pattern as new or old, and rank the new ones first.
 
 ## Before
 
-An incident opens. You search the logs for "error" and get ten thousand lines. Most say the same thing with a different number in them. Some have shown up every day for a year. You read the first page, see nothing new, and give up.
+<!-- canvas -->
+![Find the log lines that are new.](../images/canvas/log-pattern.svg)
 
-![Event deltas: log lines from otel_logs are masked so numbers become N, then counted in the window before and the incident window. Ranking puts new patterns first, and the top row is a new pattern, connection pool full. A second path groups failed spans by release and finds that v2 fails and v1 is clean. The AI SRE cites both.](../images/diagrams/event-deltas.svg)
+Step through [Find the log lines that are new](https://canvas.learnwithparam.com/case.html#aisre/4) one part at a time.
+<!-- /canvas -->
+
+An incident opens. You search the logs for "error" and get ten thousand lines. Most say the same thing with a different number in them. Some have shown up every day for a year. You read the first page, see nothing new, and give up.
 
 Two questions find the cause fast:
 

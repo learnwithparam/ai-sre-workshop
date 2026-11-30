@@ -16,11 +16,15 @@ The whole stack runs on your laptop. You can open each page, make a signup, and 
 
 ## Before
 
+<!-- canvas -->
+![Follow one bad release from signup to rollback.](../images/canvas/lab.svg)
+
+Step through [Follow one bad release from signup to rollback](https://canvas.learnwithparam.com/case.html#aisre/1) one part at a time.
+<!-- /canvas -->
+
 A team runs a signup page called Tallyfern. One morning, a new release makes signups slow and some fail. Nobody sees it for an hour. When someone looks, they open four tools and guess.
 
 This lab is the fix for that morning. It has five parts that talk to each other.
-
-![The lab: a load generator signs up fake users on the signup app, which saves to Postgres and calls docs-loader. Both send spans to the OTel collector, ClickHouse keeps them and HyperDX shows them. sre-control watches the error rate, the AI SRE reads ClickHouse through a read only SQL user, and a human approves before the runner rolls back.](../images/diagrams/lab-architecture.svg)
 
 1. **The product.** The signup app, a small Go service and Postgres.
 2. **Fake users.** A load generator signs up all day, so there is always traffic.

@@ -16,9 +16,13 @@ You can list the worst requests first, then open one and read its waterfall.
 
 ## Before
 
-The agent says "the database is slow" and sounds sure. You have no way to check. Maybe it read the right rows. Maybe it made up a smooth story. You approve, and nothing gets better.
+<!-- canvas -->
+![Open one request to prove the cause.](../images/canvas/waterfall.svg)
 
-![Trace grounding: server spans are sorted failed first, then slowest, to give the top trace ids. One opens as a waterfall where a SELECT span holds 850 ms. The AI SRE reads the same ids and makes a proposal with them. The grounding check in sre-control stores it as pending when every id is real, and refuses it when one id was never seen.](../images/diagrams/trace-grounding.svg)
+Step through [Open one request to prove the cause](https://canvas.learnwithparam.com/case.html#aisre/5) one part at a time.
+<!-- /canvas -->
+
+The agent says "the database is slow" and sounds sure. You have no way to check. Maybe it read the right rows. Maybe it made up a smooth story. You approve, and nothing gets better.
 
 A claim must come with proof you can open:
 
