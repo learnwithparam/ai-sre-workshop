@@ -19,7 +19,7 @@ You can work out the burn rate of the last hour for one service, and read it nex
 <!-- canvas -->
 ![Measure how fast the error budget burns.](../images/canvas/measure-how-fast-the-error-budget-burns.svg)
 
-Step through [Measure how fast the error budget burns](https://canvas.learnwithparam.com/case.html#aisre/11) one part at a time.
+Step through [Measure how fast the error budget burns](https://canvas.learnwithparam.com/case.html#aisre/12) one part at a time.
 <!-- /canvas -->
 
 The team pages on any error rate over 1 percent. A two minute blip at 3 a.m. wakes someone up, and it is over before they log in. A slow leak at 0.8 percent never pages, and it eats the whole month of budget. The alert watched size, not speed.

@@ -19,7 +19,7 @@ You can turn spans into one row per time bucket, with requests, errors and the e
 <!-- canvas -->
 ![Spot a minute that is not normal.](../images/canvas/spot-a-minute-that-is-not-normal.svg)
 
-Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
+Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/9) one part at a time.
 <!-- /canvas -->
 
 A team sets an alert: page when there are more than 50 errors a minute. At night, traffic is low, so half the signups can fail and nobody is paged. In the day, a busy minute pages them for nothing. The count was the wrong signal.

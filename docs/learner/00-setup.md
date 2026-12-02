@@ -19,7 +19,7 @@ The whole stack runs on your laptop. You can open each page, make a signup, and 
 <!-- canvas -->
 ![Run the whole lab on your laptop.](../images/canvas/run-the-whole-lab-on-your-laptop.svg)
 
-Step through [Run the whole lab on your laptop](https://canvas.learnwithparam.com/case.html#aisre/6) one part at a time.
+Step through [Run the whole lab on your laptop](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
 <!-- /canvas -->
 
 A team runs a signup page called Tallyfern. One morning, a new release makes signups slow and some fail. Nobody sees it for an hour. When someone looks, they open four tools and guess.

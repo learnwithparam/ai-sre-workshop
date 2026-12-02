@@ -19,7 +19,7 @@ You can say which services report, how many spans each sends, and how many of th
 <!-- canvas -->
 ![Read the raw spans before you trust an agent.](../images/canvas/read-the-raw-spans-before-you-trust-an-agent.svg)
 
-Step through [Read the raw spans before you trust an agent](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
+Step through [Read the raw spans before you trust an agent](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
 <!-- /canvas -->
 
 A signup feels slow. You open the logs of the signup app and scroll. The slow part is in the Go service, so its logs live somewhere else. You never see both at once, and you cannot count anything.
