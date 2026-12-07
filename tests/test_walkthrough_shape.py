@@ -8,16 +8,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOC = ROOT / "docs" / "walkthrough.md"
 LESSONS = ROOT / "docs" / "learner"
-LESSON_SECTIONS = (
-    "Goal",
-    "Before",
-    "Starting point",
-    "Use it",
-    "How to verify you are done",
-    "Wrap-up",
-    "If you get stuck",
-    "Next",
-)
+LESSON_SECTIONS = [
+    "1. Hook & Goal",
+    "2. Picture & Mental Model",
+    "3. Hands-On Steps",
+    "4. Code Pointer",
+    "5. Self-Check",
+]
 DIAGRAM = re.compile(r"!\[[^\]]+\]\(\.\./images/canvas/([\w-]+\.svg)\)")
 SECTIONS = [
     "The problem",
@@ -63,16 +60,14 @@ def test_every_lesson_has_its_shape():
     for lesson in lessons:
         text = lesson.read_text()
         headings = re.findall(r"^## (.+)$", text, re.M)
-        assert headings[0].startswith("Why"), lesson.name
-        missing = [h for h in LESSON_SECTIONS if h not in headings]
-        assert missing == [], f"{lesson.name}: {missing}"
+        assert headings == LESSON_SECTIONS, f"{lesson.name}: {headings}"
         assert text.startswith(f"# {lesson.name[:2]} "), f"{lesson.name}: the title starts with its number"
         assert "Complementary materials:" in text, f"{lesson.name}: the why needs reading links"
-        steps = re.split(r"^## ", text, flags=re.M)
-        step_bodies = [b for b in steps if b.startswith("Step ")]
+        step_bodies = re.split(r"^### ", text, flags=re.M)[1:]
         assert step_bodies, f"{lesson.name}: no Step headings"
         for body in step_bodies:
-            assert "**Verify:**" in body, f"{lesson.name}: {body.splitlines()[0]} has no Verify line"
+            assert re.search(r"Expect:", body), f"{lesson.name}: {body.splitlines()[0]} has no Expect line"
+            assert "**Fix if stuck:**" in body, f"{lesson.name}: {body.splitlines()[0]} has no Fix line"
         for image in re.findall(r"!\[[^\]]+\]\(([^)]+)\)", text):
             assert (lesson.parent / image).resolve().is_file(), f"{lesson.name}: {image}"
         for block in re.finditer(r"```bash\n.*?```\n\n([^\n]*)", text, re.S):
