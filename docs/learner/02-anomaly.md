@@ -19,6 +19,8 @@ You can turn spans into one row per time bucket, with requests, errors and the e
 <!-- canvas -->
 ![Spot a minute that is not normal.](../images/canvas/spot-a-minute-that-is-not-normal.svg)
 
+> **Shows:** a detector that measures the error rate every 10 seconds.
+
 Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/9) one part at a time.
 <!-- /canvas -->
 
@@ -59,6 +61,8 @@ Go back to HyperDX Search on the Traces source. The bar chart is the same idea a
 
 ![HyperDX Search on the Traces source, with a bar chart of spans over time where some bars have red tops for failed spans.](../../evidence/screens/hyperdx-traces.png)
 
+> **Shows:** HyperDX Search on the Traces source. A bar chart counts spans over time, and failed spans have red tops.
+
 A red top is the errors in that bucket. A tall bar with a thin red top is a busy, healthy bucket. A short bar that is half red is a quiet bucket in trouble. Your rate tells those two apart. The bar height alone does not.
 
 **Verify:** you can point at a bar and say if its rate is high or low.
@@ -82,6 +86,8 @@ The band also leaves out the minutes of past incidents. If it did not, one bad h
 Open AI SRE Control at http://localhost:8090. Each incident states what the detector saw, in the words of this lesson.
 
 ![The Incidents list: an open incident for subscription-backend at an 11 percent error rate, above its 3 sigma bound of 0.0 percent, with a mean of 0.0 percent over 40 clean 10 second buckets.](../../evidence/screens/console-incidents.png)
+
+> **Shows:** the Incidents list. One incident is open for subscription-backend, and older ones are resolved.
 
 Read the open one: an 11 percent error rate, a bound of 0.0 percent, and a mean over 40 clean buckets. "Clean" means the buckets of past incidents were left out.
 

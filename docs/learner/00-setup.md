@@ -19,6 +19,8 @@ The whole stack runs on your laptop. You can open each page, make a signup, and 
 <!-- canvas -->
 ![Run the whole lab on your laptop.](../images/canvas/run-the-whole-lab-on-your-laptop.svg)
 
+> **Shows:** the whole lab on one laptop, from the app to the agent.
+
 Step through [Run the whole lab on your laptop](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
 <!-- /canvas -->
 
@@ -95,13 +97,19 @@ Open the signup app. It is Tallyfern, a small invoicing product with an early li
 
 ![The Tallyfern home page with the headline "Invoices that get paid before you chase them" and a Join the early list button.](../../evidence/screens/app-home.png)
 
+> **Shows:** the Tallyfern home page with its headline and the Join the early list button.
+
 Click **Join the early list**. Fill in the form and click **Subscribe to Updates**.
 
 ![The signup form, with a green note that says "Thank you for subscribing. Your invite will arrive soon."](../../evidence/screens/app-signup.png)
 
+> **Shows:** the signup form with a green thank you note.
+
 The same form works on a phone. Real users come from both, so a slow page hurts on both.
 
 ![The same signup form on a narrow phone screen.](../../evidence/screens/app-mobile.png)
+
+> **Shows:** the same signup form on a narrow phone screen.
 
 **Verify:** a green thank you note shows in under a second.
 
@@ -110,6 +118,8 @@ The same form works on a phone. Real users come from both, so a slow page hurts 
 Open HyperDX and choose **Client Sessions**. Each row is one visit to the app from a browser. The fake users show up here too, so the list is never empty.
 
 ![HyperDX Client Sessions with three anonymous sessions, each with 21 events.](../../evidence/screens/hyperdx-sessions.png)
+
+> **Shows:** HyperDX Client Sessions. It lists three anonymous sessions.
 
 Click your session. You see each click and each request it made. This is the same data the agent will read later, just shown as a page.
 

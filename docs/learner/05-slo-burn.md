@@ -19,6 +19,8 @@ You can work out the burn rate of the last hour for one service, and read it nex
 <!-- canvas -->
 ![Measure how fast the error budget burns.](../images/canvas/measure-how-fast-the-error-budget-burns.svg)
 
+> **Shows:** two windows read against one error budget.
+
 Step through [Measure how fast the error budget burns](https://canvas.learnwithparam.com/case.html#aisre/12) one part at a time.
 <!-- /canvas -->
 
@@ -77,6 +79,8 @@ The same query also works out `burn_6h`. Read both together:
 Each incident on the control page spent some of the budget. A fast fix spends less.
 
 ![The Incidents list: one open incident for subscription-backend at 11 percent, and older resolved ones at 7, 44 and 5 percent.](../../evidence/screens/console-incidents.png)
+
+> **Shows:** the Incidents list. One incident is open for subscription-backend, and older ones are resolved.
 
 An 11 percent error rate is a burn rate of 22. At that speed, the month of budget is gone in less than a day and a half. That is why the next lesson is about acting fast, with a human still in charge.
 

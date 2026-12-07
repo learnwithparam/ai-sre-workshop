@@ -8,6 +8,8 @@ You can work through it alone, at your own pace. Each lesson has a picture of th
 
 ![The incident page after the fix: Resolved, with the rollback marked Executed and every step in the audit trail.](./evidence/screens/incident-resolved.png)
 
+> **Shows:** the incident page after the fix. It is Resolved, and the audit trail lists each step.
+
 ## Run it
 
 You need Docker with about 8 GB of memory, `make`, `uv` and an Anthropic API key.
