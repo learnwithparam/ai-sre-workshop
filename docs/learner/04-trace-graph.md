@@ -19,6 +19,8 @@ You can list the worst requests first, then open one and read its waterfall.
 <!-- canvas -->
 ![Open one request to prove the cause.](../images/canvas/open-one-request-to-prove-the-cause.svg)
 
+> **Shows:** the worst requests, opened as a waterfall.
+
 Step through [Open one request to prove the cause](https://canvas.learnwithparam.com/case.html#aisre/11) one part at a time.
 <!-- /canvas -->
 
@@ -59,6 +61,8 @@ Copy one trace id. In HyperDX, search for it and open the **Trace** tab. Each ba
 
 ![A HyperDX trace for POST /api/subscribe that takes about one second, with a long SELECT span inside it.](../../evidence/screens/hyperdx-trace.png)
 
+> **Shows:** a trace of POST /api/subscribe that takes about one second. A long SELECT span sits inside it.
+
 Read it from the top. `POST /api/subscribe` is the whole request, about one second. Under it, a `SELECT` span runs from about 100 ms to 950 ms. The `INSERT` after it is short. So the signup spends most of its time waiting on one query.
 
 The agent reads the same tree with `get_trace_waterfall` in [workshop/04-trace-graph.sql](../../workshop/04-trace-graph.sql).
@@ -83,6 +87,8 @@ These checks run on the server. A prompt cannot turn them off.
 When a proposal passes, the approval page lists each trace id and says it was checked.
 
 ![The approval page for Roll back release: the root cause in the agent's words, six trace ids checked against ClickStack, and the blast radius.](../../evidence/screens/approval-pending.png)
+
+> **Shows:** the approval page for Roll back release. It shows the root cause, the traces checked and the blast radius.
 
 Open one of the ids in HyperDX. It shows the same slow `SELECT` you read in Step 2. That is what grounded means: a claim you can open and check yourself.
 

@@ -19,6 +19,8 @@ You can mark each log pattern as new or old, and rank the new ones first.
 <!-- canvas -->
 ![Find the log lines that are new.](../images/canvas/find-the-log-lines-that-are-new.svg)
 
+> **Shows:** log lines turned into shapes and counted in two windows.
+
 Step through [Find the log lines that are new](https://canvas.learnwithparam.com/case.html#aisre/10) one part at a time.
 <!-- /canvas -->
 
@@ -76,6 +78,8 @@ Open [workshop/04-trace-graph.sql](../../workshop/04-trace-graph.sql) and find `
 In the live incident, the agent runs your query as `get_event_deltas`. Here is its reply in LibreChat.
 
 ![The agent's reply: an 11 percent error rate, p95 of 1066 ms against 239 ms. Release v2 fails 14.7 percent of the time and v1 fails none. Only POST /api/subscribe fails. A new log pattern, connection pool exhausted, shows up 102 times. Failing trace ids follow.](../../evidence/screens/chat-proposal.png)
+
+> **Shows:** the agent's reply with the symptom and the evidence. All failures are on release v2.
 
 Find the two clues from this lesson in it:
 

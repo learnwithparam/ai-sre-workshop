@@ -19,6 +19,8 @@ You can say which services report, how many spans each sends, and how many of th
 <!-- canvas -->
 ![Read the raw spans before you trust an agent.](../images/canvas/read-the-raw-spans-before-you-trust-an-agent.svg)
 
+> **Shows:** one place that holds every signal.
+
 Step through [Read the raw spans before you trust an agent](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
 <!-- /canvas -->
 
@@ -39,6 +41,8 @@ The stack is up from [Set up the lab](00-setup.md), and you made at least one si
 Open HyperDX at http://localhost:8080 and choose **Search**. Pick the **Traces** source. Each row is one span: one piece of work inside a request.
 
 ![HyperDX Search on the Traces source for subscription-backend, with a bar chart of spans over time and a table of spans such as POST /api/subscribe and INSERT.](../../evidence/screens/hyperdx-traces.png)
+
+> **Shows:** HyperDX Search on the Traces source. A bar chart counts spans over time, and failed spans have red tops.
 
 Read the screen from the top:
 

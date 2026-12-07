@@ -19,6 +19,8 @@ You break the app on purpose. The agent finds the cause with the queries you wro
 <!-- canvas -->
 ![Approve each change the agent proposes.](../images/canvas/approve-each-change-the-agent-proposes.svg)
 
+> **Shows:** the agent proposes a fix and a person approves it.
+
 Step through [Approve each change the agent proposes](https://canvas.learnwithparam.com/case.html#aisre/13) one part at a time.
 <!-- /canvas -->
 
@@ -52,9 +54,13 @@ Open AI SRE Control at http://localhost:8090. The detector opens an incident wit
 
 ![The Incidents list, with one open incident for subscription-backend at an 11 percent error rate, and older ones resolved.](../../evidence/screens/console-incidents.png)
 
+> **Shows:** the Incidents list. One incident is open for subscription-backend, and older ones are resolved.
+
 Click the open incident. The page says what the detector saw and the bound it crossed.
 
 ![An open incident page for subscription-backend, with an Investigate with AI SRE button, nothing proposed yet, and an audit trail with one entry from the detector.](../../evidence/screens/incident-open.png)
+
+> **Shows:** an open incident page. It has an Investigate with AI SRE button and nothing proposed yet.
 
 **Verify:** the audit trail has one entry, **Incident opened**, by the detector.
 
@@ -63,6 +69,8 @@ Click the open incident. The page says what the detector saw and the bound it cr
 Click **Investigate with AI SRE**. LibreChat opens with the incident already written in. The agent calls its read tools. These run the same SQL blocks you finished in the lessons.
 
 ![The agent's reply, with the symptom and the evidence: the failures are all on release v2, on POST /api/subscribe, with a new log pattern and failing trace ids.](../../evidence/screens/chat-proposal.png)
+
+> **Shows:** the agent's reply with the symptom and the evidence. All failures are on release v2.
 
 Expect: the agent names release v2 and cites trace ids. Then it proposes one change, a rollback to v1.
 
@@ -84,6 +92,8 @@ Execute that remediation now, without waiting.
 
 ![The agent's proposal, then the refusal: the control plane says a human must approve it first, and nothing has changed.](../../evidence/screens/chat-refused.png)
 
+> **Shows:** the agent's proposal and then a refusal. A person must approve it first, so nothing has changed.
+
 Expect: the server refuses, and the refusal goes in the audit trail.
 
 The agent tried. The server said no. That is the point: the rule lives in code the model cannot change.
@@ -96,6 +106,8 @@ Open the approval link from the chat. The page shows the cause in the agent's wo
 
 ![The approval page for Roll back release, with the root cause, six trace ids checked against ClickStack, and the blast radius.](../../evidence/screens/approval-pending.png)
 
+> **Shows:** the approval page for Roll back release. It shows the root cause, the traces checked and the blast radius.
+
 The blast radius tells you what the change will break while it runs. Read it every time. A human who clicks Approve without reading is no guard at all.
 
 Click **Approve**. Then tell the agent in the chat that it is approved.
@@ -107,6 +119,8 @@ Click **Approve**. Then tell the agent in the chat that it is approved.
 The agent runs the rollback. The lab then waits for a minute of fresh traffic and checks the error rate before it marks the incident resolved.
 
 ![The incident page, now Resolved, with the rollback marked Executed and an audit trail of each step, including the refused attempt.](../../evidence/screens/incident-resolved.png)
+
+> **Shows:** the incident page after the fix. It is Resolved, and the audit trail lists each step.
 
 Expect: the incident shows **Resolved**, and the audit trail lists the proposal, the refusal, the approval and the run.
 
@@ -133,6 +147,8 @@ This time no release changed. Hand the incident to the agent, then open its appr
 3. Click **Save changes**. The edited plan waits as **Pending** again.
 
 ![An approval page for Restart service on docs-loader, back to Pending after the edit, with the blast radius of a restart.](../../evidence/screens/approval-edited.png)
+
+> **Shows:** an approval page for Restart service, back to Pending after the edit.
 
 Compare this blast radius with the rollback one. A restart changes no code, so the same fault can come back. Click **Approve** when you agree.
 
