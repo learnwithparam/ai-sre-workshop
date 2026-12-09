@@ -14,9 +14,9 @@ also runs live. `make e2e` proves every change before it is called done.
   `tests/test_gate.py` fails on a path in neither.
 - The score is done: each point in `scripts/rubric.py` binds one test. Add test and rubric line together.
 - The SQL attendees write is the SQL the agent runs: tools load named blocks from `workshop/`, never inline.
-- Every MCP tool is classified in `sre-control/sre_control/policy.py`; only `execute_remediation` acts, and
+- Every MCP tool is classified in `sre-control/sre_control/policy.py`. Only `execute_remediation` acts, and
   only after a human approval event.
-- The audit log is append-only; state derives from `sre.incident_events`.
+- The audit log is append-only. State derives from `sre.incident_events`.
 - Learners follow `docs/learner/`, one lesson per exercise plus setup and the live incident, in the buildcamp
   lesson shape: why with reading links, a Before drawing, steps that each end in **Verify:**, and an `Expect:`
   line after every bash block. Every `evidence/screens/*.png` sits on some lesson. Drawings are the lwp-canvas
