@@ -2,6 +2,8 @@
 
 ## 1. Hook & Goal
 
+**The app:** Tallyfern is a signup page for a small team's product. Its signup app sends every signal to one store, and an AI SRE agent reads that store.
+
 **The problem:** A team runs a signup page called Tallyfern. One morning, a new release makes signups slow and some fail. Nobody sees it for an hour. When someone looks, they open four tools and guess.
 
 **Your goal:** The whole stack runs on your laptop. You can open each page, make a signup, and find your own visit in HyperDX.
