@@ -49,6 +49,7 @@ check: ## Lint, prose, plain English in the lessons, unit and structural tests (
 	uv run --quiet ruff format --check .
 	uv run --quiet python scripts/check_prose.py
 	node scripts/learner-clarity.mjs
+	node scripts/plain-rules.mjs README.md docs/learner/*.md docs/walkthrough.md k8s/README.md
 	python3 scripts/kaas/check-quality.py
 	@test -d scripts/mermaid/node_modules || (cd scripts/mermaid && npm ci --silent --no-audit --no-fund)
 	node scripts/check-mermaid.mjs $$(git ls-files -co --exclude-standard '*.md')

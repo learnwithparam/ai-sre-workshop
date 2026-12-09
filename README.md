@@ -4,7 +4,7 @@ You run a small web app on your laptop, with full telemetry in ClickStack. Then 
 
 An AI SRE agent reads the telemetry with the SQL you write. It finds the cause and proposes one fix. Nothing runs until you approve it. Every step lands in an audit log you can query.
 
-You can work through it alone, at your own pace. Each lesson has a picture of the idea, the exact commands, what you should see, and a screenshot.
+You can work through it alone, at your own pace. Each lesson has a picture of the idea, the exact commands, what you will see, and a screenshot.
 
 ![The incident page after the fix: Resolved, with the rollback marked Executed and every step in the audit trail.](./evidence/screens/incident-resolved.png)
 

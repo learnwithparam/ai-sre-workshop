@@ -112,7 +112,7 @@ HyperDX has the same two views by hand. In Search, the left panel offers **Event
 
 **Question:** Why does a new pattern beat a loud one?
 
-**Answer:** A loud pattern may have shown up every day for a year. A new pattern, with no count in the baseline window, is what changed. Masking turns lines into patterns you can count, and two windows of the same length make the counts fair.
+**Answer:** A loud pattern can have shown up every day for a year. A new pattern, with no count in the baseline window, is what changed. Masking turns lines into patterns you can count, and two windows of the same length make the counts fair.
 
 You are done when:
 

@@ -84,9 +84,9 @@ The detector uses this same rate. Open the `analyze_service_anomalies` block in 
 - `bound` is the mean plus three sigma.
 - `anomalous` is true only when the last minute is over the bound and also `min_delta` over the mean.
 
-The floor matters. A service with no errors at all has a sigma of zero. Without the floor, one failed signup would open an incident.
+The floor matters. A service with no errors at all has a sigma of zero. Without the floor, one failed signup opens an incident.
 
-The band also leaves out the minutes of past incidents. If it did not, one bad hour would teach the detector that errors are normal.
+The band also leaves out the minutes of past incidents. If it did not, one bad hour teaches the detector that errors are normal.
 
 **Expect:** you can say why a quiet service needs the floor.
 
@@ -104,7 +104,7 @@ Read the open one: an 11 percent error rate, a bound of 0.0 percent, and a mean 
 
 **Expect:** you read the open incident as an 11 percent error rate, a bound of 0.0 percent and a mean over 40 clean buckets.
 
-**Fix if stuck:** If no incident is open, the fake users may be healthy. That is fine, older incidents still show.
+**Fix if stuck:** If no incident is open, the fake users can be healthy. That is fine, older incidents still show.
 
 ## 4. Code Pointer
 
@@ -115,7 +115,7 @@ Read the open one: an 11 percent error rate, a bound of 0.0 percent, and a mean 
 
 **Question:** Why does the detector need a floor over the mean?
 
-**Answer:** A service with no errors has a sigma of zero. Without the floor, one failed signup would open an incident. A rate is fair across busy and quiet times, and the three sigma band says how far is too far.
+**Answer:** A service with no errors has a sigma of zero. Without the floor, one failed signup opens an incident. A rate is fair across busy and quiet times, and the three sigma band says how far is too far.
 
 You are done when:
 

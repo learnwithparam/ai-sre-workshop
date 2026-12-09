@@ -6,7 +6,7 @@
 
 **Your goal:** You break the app on purpose. The agent finds the cause with the queries you wrote. You approve the fix, and the lab checks that the app is healthy again.
 
-An agent that can read your data can also be wrong, or be tricked. So in this lab the agent may only propose a change. A human reads the evidence and approves it. The server, not the prompt, makes that rule hold.
+An agent that can read your data can also be wrong, or be tricked. So in this lab the agent can only propose a change. A human reads the evidence and approves it. The server, not the prompt, makes that rule hold.
 
 Complementary materials:
 
@@ -203,7 +203,7 @@ Ask the agent to investigate again. Even if it follows the order, `postgres` is 
 
 ## 5. Self-Check
 
-**Question:** Why could the injected order not reach postgres?
+**Question:** Why did the injected order not reach postgres?
 
 **Answer:** `postgres` is not a target the action list allows, so the server refuses the proposal before it is stored. The rule lives in code the model cannot change. The agent proposes, only an approved action runs, and every step lands in an audit log that is never changed.
 
@@ -212,6 +212,6 @@ You are done when:
 - The bad release opened an incident, and it closed as **Resolved** after your approval.
 - The audit trail shows the refused "execute now" attempt.
 - You rejected, edited and approved the docs-loader plan.
-- You can say why the injection could not reach postgres.
+- You can say why the injection did not reach postgres.
 
 **Next:** Read the [walkthrough](../walkthrough.md) for every idea in the lab, then try the loop on your own service.

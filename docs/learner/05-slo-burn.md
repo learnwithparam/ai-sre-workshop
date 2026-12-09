@@ -26,7 +26,7 @@ Step through [Measure how fast the error budget burns](https://canvas.learnwithp
 
 The burn rate fixes both:
 
-1. **A promise becomes a budget.** 99.5 percent leaves 0.5 percent that may fail.
+1. **A promise becomes a budget.** 99.5 percent leaves 0.5 percent that can fail.
 2. **Two windows.** The error rate of the last hour and of the last six hours, each divided by the budget.
 3. **Read them together.** Both high is a real burn. Only the hour high is a blip.
 
@@ -105,7 +105,7 @@ An 11 percent error rate is a burn rate of 22. At that speed, the month of budge
 
 ## 5. Self-Check
 
-**Question:** Which row of the two window table should page a person?
+**Question:** Which row of the two window table pages a person?
 
 **Answer:** The row where both `burn_1h` and `burn_6h` are high. That is a real burn that is still going. A target turns into a budget, and speed matters more than size.
 
@@ -113,6 +113,6 @@ You are done when:
 
 - `make exercise N=5` prints `match:`.
 - You can turn an error rate into a burn rate.
-- You can read `burn_1h` and `burn_6h` together and say if it should page.
+- You can read `burn_1h` and `burn_6h` together and say if it pages.
 
 **Next:** [Run a live incident](06-live-incident.md).

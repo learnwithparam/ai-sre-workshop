@@ -29,8 +29,8 @@ Everything runs in the `clickstack-demo` namespace.
   published host port.
 - Credentials come from a Kustomize-generated Secret (`k8s/secret.env`) instead
   of the repo-root `.env`. This keeps `k8s/` self-contained, because kustomize cannot
-  read files above its own directory, so pointing at `../.env` would force
-  `--load-restrictor LoadRestrictionsNone` onto every command. It's the same
+  read files above its own directory, so pointing at `../.env` forces
+  `--load-restrictor LoadRestrictionsNone` onto every command. It is the same
   four keys, so `cp ../.env secret.env` works if you already ran compose.
 
 ## Quick Start
@@ -88,10 +88,10 @@ ClusterRole/ClusterRoleBinding are cluster-scoped and are removed by
 
 - **More/less load:** edit `LOCUST_USERS` in `load-generator.yaml`.
 - **Use a different local port:** change the left-hand side of the
-  port-forward, e.g. `port-forward svc/subscription-app 9000:8000`.
+  port-forward, for example `port-forward svc/subscription-app 9000:8000`.
 - **Rotate credentials:** edit `secret.env`, re-run `kubectl apply -k .`, then
   restart the pods so they pick up the new values (the Secret name is stable, so
-  an updated Secret alone won't restart anything):
+  an updated Secret alone does not restart anything):
 
   ```bash
   kubectl apply -k .

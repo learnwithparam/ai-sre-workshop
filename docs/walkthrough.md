@@ -136,13 +136,13 @@ Each term below has one short definition. Other sections link here by anchor.
 **Audit log.** An append-only history where every step adds a row and no row is changed. The current state of an incident is read back from these rows, so the past cannot be rewritten.
 
 <a id="c-autonomy-level"></a>
-**Autonomy level.** How much an agent may do without a person. The lab places each action on that scale by itself, and keeps every action at level two, where a person approves.
+**Autonomy level.** How much an agent can do without a person. The lab places each action on that scale by itself, and keeps every action at level two, where a person approves.
 
 <a id="c-baseline"></a>
 **Baseline.** The stretch of time the detector calls healthy. The last minute is judged against it, so changing the baseline changes every verdict.
 
 <a id="c-burn-rate"></a>
-**Burn rate.** How fast the [error budget](#c-error-budget) is being spent, as a multiple of the rate that would use it up exactly at the end of the window. Rate 1 is on target, and rate 100 empties a thirty day budget in about seven hours.
+**Burn rate.** How fast the [error budget](#c-error-budget) is being spent, as a multiple of the rate that uses it up exactly at the end of the window. Rate 1 is on target, and rate 100 empties a thirty day budget in about seven hours.
 
 <a id="c-cardinality"></a>
 **Cardinality.** The number of different values a fact can take. A store that keeps one series per value gets expensive with a user id, while a status code with a few values stays cheap.
@@ -160,7 +160,7 @@ Each term below has one short definition. Other sections link here by anchor.
 **Event delta.** A failing window and a healthy window compared attribute by attribute. The attribute that changed, such as a release, rises to the top, so the data picks the suspect.
 
 <a id="c-excessive-agency"></a>
-**Excessive agency.** Access wider than the job needs. A mounted container socket that could restart one service can also start any container, so the lab limits each tool to what its job requires.
+**Excessive agency.** Access wider than the job needs. A mounted container socket that can restart one service can also start any container, so the lab limits each tool to what its job requires.
 
 <a id="c-grounding"></a>
 **Grounding.** Checking every trace id, service and release a proposal cites against telemetry before the proposal is stored. A fluent cause that cites an id nobody recorded is refused.
@@ -169,7 +169,7 @@ Each term below has one short definition. Other sections link here by anchor.
 **Guardrail source.** Google's guidance on AI engineering for reliable operations, which names the controls this lab uses. Those are least privilege, no ambient access, circuit breakers, dry runs and safe defaults.
 
 <a id="c-incident-exclusion"></a>
-**Incident exclusion.** Dropping past incident buckets from the baseline. If the last failure stayed in the baseline it would raise the mean and widen the band, so the next failure would look normal.
+**Incident exclusion.** Dropping past incident buckets from the baseline. If the last failure stays in the baseline, it raises the mean and widens the band, so the next failure looks normal.
 
 <a id="c-least-privilege"></a>
 **Least privilege.** Each layer reaches only what sits inside the layer around it. The agent's database account is read only, with a time limit and a row limit, so the worst a bad query can do is fail.
@@ -199,7 +199,7 @@ Each term below has one short definition. Other sections link here by anchor.
 **SLI.** A service level indicator: good events divided by valid events, measured from what the user feels. Leave out events that prove nothing, such as a health check that always passes.
 
 <a id="c-slo"></a>
-**SLO.** A service level objective: a named indicator, a target and a window. The target should also say what happens when it is missed, or it is only decoration.
+**SLO.** A service level objective: a named indicator, a target and a window. The target must also say what happens when it is missed, or it is only decoration.
 
 <a id="c-symptom-alerting"></a>
 **Symptom alerting.** Paging on what a user sees, such as signups returning errors, instead of a machine condition such as a processor at 85 percent. Cause alerts that never reach a user teach the team to ignore the pager.
@@ -214,7 +214,7 @@ Each term below has one short definition. Other sections link here by anchor.
 **Trace graph.** A waterfall of one request, with one bar per step against time. It shows which step holds the time, which a list of log lines cannot show.
 
 <a id="c-wide-event"></a>
-**Wide event.** One record per request with every fact you might later need, such as release, region and tier. A fact nobody wrote down cannot be added at 3am.
+**Wide event.** One record per request with every fact you will later need, such as release, region and tier. A fact nobody wrote down cannot be added at 3am.
 
 ## Run it
 
