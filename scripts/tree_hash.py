@@ -61,6 +61,7 @@ NOT_STAMPED: tuple[tuple[str, str], ...] = (
     ("scripts/learner-clarity.mjs", "a `make check` step, copied from the teach repo"),
     ("scripts/plain-english.mjs", "the reading grade learner-clarity.mjs reads, copied from the teach repo"),
     ("scripts/plain-rules.mjs", "a `make check` step, copied from the teach repo"),
+    ("scripts/app-hook.mjs", "a `make check` step, copied from the teach repo"),
     ("scripts/prose-rules.json", "the word lists that step reads"),
     ("scripts/kaas/", "the vendored house rules those word lists come from"),
     ("quality-baseline.json", "the ratchet check-quality reads, a `make check` step"),
