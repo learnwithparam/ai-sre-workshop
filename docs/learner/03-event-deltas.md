@@ -19,10 +19,10 @@ Complementary materials:
 <!-- canvas -->
 ![Find the log lines that are new.](../images/canvas/find-the-log-lines-that-are-new.svg)
 
-> **Shows:** log lines turned into shapes and counted in two windows.
-
 Step through [Find the log lines that are new](https://canvas.learnwithparam.com/case.html#aisre/10) one part at a time.
 <!-- /canvas -->
+
+> **Shows:** log lines turned into shapes and counted in two windows.
 
 Two questions find the cause fast:
 

@@ -19,10 +19,10 @@ Complementary materials:
 <!-- canvas -->
 ![Approve each change the agent proposes.](../images/canvas/approve-each-change-the-agent-proposes.svg)
 
-> **Shows:** the agent proposes a fix and a person approves it.
-
 Step through [Approve each change the agent proposes](https://canvas.learnwithparam.com/case.html#aisre/13) one part at a time.
 <!-- /canvas -->
+
+> **Shows:** the agent proposes a fix and a person approves it.
 
 In this lab, each step has one owner:
 

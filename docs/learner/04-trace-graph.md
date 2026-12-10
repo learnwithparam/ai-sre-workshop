@@ -19,10 +19,10 @@ Complementary materials:
 <!-- canvas -->
 ![Open one request to prove the cause.](../images/canvas/open-one-request-to-prove-the-cause.svg)
 
-> **Shows:** the worst requests, opened as a waterfall.
-
 Step through [Open one request to prove the cause](https://canvas.learnwithparam.com/case.html#aisre/11) one part at a time.
 <!-- /canvas -->
+
+> **Shows:** the worst requests, opened as a waterfall.
 
 A claim must come with proof you can open:
 
