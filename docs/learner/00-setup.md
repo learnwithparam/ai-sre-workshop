@@ -21,8 +21,8 @@ Complementary materials:
 <!-- canvas -->
 ![Run the whole lab on your laptop.](../images/canvas/run-the-whole-lab-on-your-laptop.svg)
 
-
 > **Shows:** the whole lab on one laptop, from the app to the agent.
+
 Step through [Run the whole lab on your laptop](https://canvas.learnwithparam.com/case.html#aisre/7) one part at a time.
 <!-- /canvas -->
 

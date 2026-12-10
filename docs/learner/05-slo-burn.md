@@ -19,8 +19,8 @@ Complementary materials:
 <!-- canvas -->
 ![Measure how fast the error budget burns.](../images/canvas/measure-how-fast-the-error-budget-burns.svg)
 
-
 > **Shows:** two windows read against one error budget.
+
 Step through [Measure how fast the error budget burns](https://canvas.learnwithparam.com/case.html#aisre/12) one part at a time.
 <!-- /canvas -->
 
