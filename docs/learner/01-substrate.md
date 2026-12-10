@@ -19,10 +19,10 @@ Complementary materials:
 <!-- canvas -->
 ![Read the raw spans before you trust an agent.](../images/canvas/read-the-raw-spans-before-you-trust-an-agent.svg)
 
-Step through [Read the raw spans before you trust an agent](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
-<!-- /canvas -->
 
 > **Shows:** one place that holds every signal.
+Step through [Read the raw spans before you trust an agent](https://canvas.learnwithparam.com/case.html#aisre/8) one part at a time.
+<!-- /canvas -->
 
 In this lab, both services send to one place:
 

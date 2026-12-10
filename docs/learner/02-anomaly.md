@@ -19,10 +19,10 @@ Complementary materials:
 <!-- canvas -->
 ![Spot a minute that is not normal.](../images/canvas/spot-a-minute-that-is-not-normal.svg)
 
-Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/9) one part at a time.
-<!-- /canvas -->
 
 > **Shows:** a detector that measures the error rate every 10 seconds.
+Step through [Spot a minute that is not normal](https://canvas.learnwithparam.com/case.html#aisre/9) one part at a time.
+<!-- /canvas -->
 
 The lab does it with rates:
 

@@ -67,7 +67,7 @@ sequenceDiagram
     S->>S: Resolve the incident
 ```
 
-The proposal is the step most learners doubt. The server refuses it when a trace id has no spans, when a service or release has no telemetry, or when a trace began before the incident opened. A refusal is the guardrail working, and the agent has to cite real evidence to continue.
+The proposal is the step most learners doubt. The server refuses it in three cases. A trace id has no spans. A service or release has no telemetry. Or a trace began before the incident opened. A refusal is the guardrail working, and the agent has to cite real evidence to continue.
 
 ### The stack
 
@@ -181,7 +181,7 @@ Each term below has one short definition. Other sections link here by anchor.
 **Loop.** The six steps from detection to verification: detect, investigate, propose, approve, execute and verify. The agent does the reading and proposing, and a person makes the call.
 
 <a id="c-prompt-injection"></a>
-**Prompt injection.** Text in data that the agent reads and then treats as an instruction. Anyone who can make the system log a string can speak to the agent, so the stop has to sit in the runner and not only in the prompt.
+**Prompt injection.** Text in data that the agent reads and then treats as an instruction. Anyone who can make the system log a string can speak to the agent. So the stop has to sit in the runner, not only in the prompt.
 
 <a id="c-recovery-check"></a>
 **Recovery check.** After an action runs, the same signal that opened the incident is watched on fresh traffic before the incident resolves. An exit code only proves that a command finished.
@@ -242,7 +242,7 @@ The agent has no authority to act on it. `propose_remediation` runs `validate_ac
 
 ### Approval fatigue
 
-Watch what the approval page shows before the Approve button. It shows the cited evidence and the blast radius from `BLAST_RADIUS` in `policy.py`. For a rollback, that text says the signup page returns errors for the few seconds the container takes to pass its health check, and that the newer release is withdrawn until it is fixed.
+Watch what the approval page shows before the Approve button. It shows the cited evidence and the blast radius from `BLAST_RADIUS` in `policy.py`. For a rollback, that text says the signup page returns errors for the few seconds the container takes to pass its health check. It also says the newer release is withdrawn until it is fixed.
 
 If the incident recovers while a proposal is still pending, the detector expires that proposal with the reason `self_recovered`. A stale approval cannot then redeploy a system that is already healthy.
 

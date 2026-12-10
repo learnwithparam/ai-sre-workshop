@@ -90,8 +90,8 @@ ClusterRole/ClusterRoleBinding are cluster-scoped and are removed by
 - **Use a different local port:** change the left-hand side of the
   port-forward, for example `port-forward svc/subscription-app 9000:8000`.
 - **Rotate credentials:** edit `secret.env`, re-run `kubectl apply -k .`, then
-  restart the pods so they pick up the new values (the Secret name is stable, so
-  an updated Secret alone does not restart anything):
+  restart the pods so they pick up the new values.
+  The Secret name is stable, so an updated Secret alone does not restart anything:
 
   ```bash
   kubectl apply -k .
